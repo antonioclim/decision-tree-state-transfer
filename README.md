@@ -1,29 +1,55 @@
-# State transfer companion version 1.5.0 documentary candidate
+# First-update and ordinal robustness certificates
 
-This companion source package is prepared for version 1.5.0 of Retain, reseed or restart: State-transfer interventions in adaptive decision-tree populations under concept drift. The owner-confirmed file-level terms are recorded in RIGHTS_STATUS.json and LICENCE_PROPOSALS.json. This archive freezes the local preparation state; it does not itself create a hosted release, tag, DOI or publication permission. Later hosting-service metadata identify any actual publication of these exact bytes.
+Andrei Toma and Antonio Clim · Version 1.6.0
 
-## Source and protocol boundary
+This supplement accompanies *Same predictions, different updates: Certifying checkpoint restoration in adaptive decision-tree populations*. It includes a reference implementation, executable examples and checks for the retained evidence in Supplementary Sections S20–S22.
 
-The historical public version 1.0.0 is unchanged. This source payload retains byte-verified recovered software and the six declared F10 import-prefix corrections. All 79 JavaScript sources are exact copies of the sources accepted by the recorded Node --check audit. No new check, import, test, model, RNG or scientific recalculation was performed while preparing this filtered copy.
+## What the archive can verify
 
-The original 11,803-byte I05 lock was recovered with its historical digest, but contains environment metadata and is held privately. The existing 12,350-byte public documentary derivative is retained byte-for-byte under protocols/study2/. Differences from the original are confined to twelve environment-path substitutions and explicit derivation metadata. The substituted paths use source basenames; the remaining protocol values are identical. It is not substituted at the historical working-path and must not be described as the exact original lock.
+| Component | Check | Evidence boundary |
+|---|---|---|
+| `certificate/` | First mandatory commit, exact finite binary64 predictor equality and adjacent-swap distances under fixed or independently varying scores | Small synthetic examples and an exhaustive oracle for the short test cases. The scope is a single mandatory stage. |
+| `validation/first_update/` | Fixed-score and predictor checks for the MINIMAL and LC1 cases, with comparisons against saved boundary observations | Sort comparison counts, native replay outcomes and snapshot digests are retained observations. |
+| `validation/recurrence/` | The paired count contrasts and the recorded stopping conditions in S21 | Completed branches stay paired within each source. The stock and full-prefix stops and both signs of interaction remain visible. Inference for the short-prefix design is descriptive. |
+| `validation/calibration/` | Scores and predictor comparisons for the four fixed pre-update LC1 development checkpoints in S22.4 | Recomputed from the two exact version 1.5.0 archives. Calibration only. |
 
-Some retained routines, including the I06 preflight-guard test, require the exact original lock or other historical sealed-input bindings. Those data-file dependencies are distinct from the static relative-JavaScript-import graph. This filtered payload is not claimed to run the complete original native test or campaign route. The historical public validator is preserved as source and is not advertised as a version 1.5.0 qualification command. The private administrative checker and historical approval dossier are excluded.
+These checks use the saved evidence, execute zero learner calls and require no network once the inputs are in place. The restart function, future prequential loss and performance of a full benchmark campaign are outside the scope of this distribution.
 
-## Scientific evidence
+## Run from a fresh extraction
 
-Study 1 and Study 2 retain their historical samples and primary inferential families. The corrected AB1 existing-record resource analysis uses one shared exploratory 18-contrast family. All three simultaneous APW directions remain unresolved; no simultaneous five- or six-coordinate dominance is established. The historical J1/J2 anchor is not independently requalified. A new release does not recalibrate or confirm those historical families.
+Use Python 3.11 or later with binary64 floats and Node.js 22 or later. A package manager and Python or JavaScript dependencies are unnecessary.
 
-Finite qualification and MT1 are separately scoped saved evidence. CT4 retained BASE/NO_UPGRADE_SELECTED and LC1 remains STOP. MT1's original owner STOP, later supplementary saved-data audit with its legacy CPU-field exception and descriptive extraction remain different objects. No new predictions, ratios, inference, retries or source/calendar generation are claimed. The separate evidence candidate identifies byte-exact members and explicitly labelled metadata projections. Missing original CPU fields remain absent, not zero.
+PowerShell
 
-## Privacy and rights
+```powershell
+py -3 -I -S -B .\verify_release.py --fixtures-only
+$LASTEXITCODE
+```
 
-Private absolute paths, VM/process identifiers and historical authorization material are outside the public evidence candidate. Documented projections retain scientific fields and original object hashes; they are not native closeouts or replacement receipts. Original private records and the exact original I05 remain unchanged in custody.
+Linux or macOS
 
-Existing file-specific licence terms are preserved. The owner-confirmed terms for new or modified files are recorded in LICENCE_PROPOSALS.json and licensing/licence-map.json, linked to the approved predecessor scope in RIGHTS_STATUS.json. This local record does not authorize publication. Licence texts and notices retain their own terms. This is source-available material, not an OSI-open-source assertion.
+```sh
+python3 -I -S -B ./verify_release.py --fixtures-only
+printf '%s\n' "$?"
+```
 
-## Version and citation
+Expect exit code 0 and `PASS_FIXTURES_AND_SAVED_EVIDENCE`. This checks the inventory and hashes, runs the Node.js tests and reproduces the S20 and S21 saved-evidence outputs. For the four LC1 checkpoints, obtain the two archives listed below and keep them zipped in one directory. Keep that directory outside this extracted supplement.
 
-The intended version is 1.5.0. Historical exact version DOI: https://doi.org/10.5281/zenodo.22852261 ; existing series DOI: https://doi.org/10.5281/zenodo.22852260. Neither identifies this new file set. No new version DOI is embedded or predicted in this prepared archive. Use the exact hosted version identifier only after an authorised publication and verification of its files. CITATION.cff describes the prepared companion without assigning a new DOI. Word manuscripts, publisher-facing figure files and raw private operational carriers are outside these source/evidence payloads.
+| Required v1.5.0 archive | SHA-256 |
+|---|---|
+| `ANDREI_1_5_0_SOURCE_PREPARED_R2.zip` | `b7b82ec0c05a8711ce5b6779d28b1c71808e6a4102cfd71022a0f5944fa1a6f9` |
+| `ANDREI_1_5_0_EVIDENCE_RIGHTS_RECORDED_R1.zip` | `8058e2327df18aca4b142090cc2a88e3ce05f1f9e9998d3ae192fc506b58e079` |
 
-PUBLIC_RELEASE_GATE.json, RELEASE_STATUS.json and RIGHTS_STATUS.json preserve dated local preparation and confirmation records. Their publication flags describe that recorded preparation state, not a live query of a subsequently hosted release. The current hosted record, if later created, is separate. package.json private=true is retained as an npm-registry safeguard. No source command in a historical scientific snapshot is permission or a qualified version 1.5.0 run instruction.
+Use either [the fixed Zenodo v1.5.0 record](https://doi.org/10.5281/zenodo.23867852) or [the GitHub v1.5.0 release](https://github.com/antonioclim/decision-tree-state-transfer/releases/tag/v1.5.0).
+
+```powershell
+py -3 -I -S -B .\verify_release.py --archives ..\archives
+```
+
+```sh
+python3 -I -S -B ./verify_release.py --archives ../archives
+```
+
+Replace the example path with the actual archive directory if necessary. Expect `PASS_SUPPLEMENT`, four calibration cases and zero learner calls. A changed input, missing member or calculation mismatch returns a non-zero exit code. Use `--manifest-only` for integrity checking without Node.js.
+
+The study data and previous analyses remain cited by their version-specific records. See [Citation](CITATION.md), [provenance](PROVENANCE.md) and [rights](RIGHTS.md).

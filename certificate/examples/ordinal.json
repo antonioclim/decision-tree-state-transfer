@@ -1,0 +1,20 @@
+{
+  "dimensions": 1,
+  "prefixWork": 10,
+  "incumbent": { "type": "leaf", "action": 0 },
+  "population": [
+    { "fitness": 2, "tree": { "type": "leaf", "action": 0 } },
+    { "fitness": 1, "tree": { "type": "leaf", "action": 1 } },
+    { "fitness": 2, "tree": { "type": "leaf", "action": 0 } },
+    {
+      "fitness": 2,
+      "tree": {
+        "type": "split",
+        "feature": 0,
+        "threshold_bits": "0000000000000000",
+        "left": { "type": "leaf", "action": 0 },
+        "right": { "type": "leaf", "action": 1 }
+      }
+    }
+  ]
+}

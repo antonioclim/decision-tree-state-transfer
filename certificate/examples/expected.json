@@ -1,0 +1,29 @@
+{
+  "commitEquivalent": true,
+  "commitWitnessBudget": null,
+  "intervals": [
+    {
+      "before": 12,
+      "from": 0,
+      "leftCommits": false,
+      "predictionWitness": null,
+      "rightCommits": false
+    },
+    {
+      "before": null,
+      "from": 12,
+      "leftCommits": true,
+      "predictionWitness": {
+        "leftAction": 0,
+        "rightAction": 1,
+        "x": [
+          0
+        ]
+      },
+      "rightCommits": true
+    }
+  ],
+  "observation": "first mandatory commit and deployed binary predictor",
+  "predictionEquivalent": false,
+  "predictionWitnessBudget": 12
+}
